@@ -1,0 +1,104 @@
+
+
+body{
+    background-color: #272757;
+    text-align: center;
+    font-family: 'Segoe UI' , Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: center;
+}
+
+
+.players-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 32px;
+    gap: 32px;
+}
+
+.player-box, tie-box {
+    background: #e7f1fa;
+    border-radius: 10px;
+    padding: 18px 28px;
+    min-width: 100px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #1d8be3;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.7);
+
+}
+
+.tie-box{
+    background: #f2f2f2;
+    color: #666;
+}
+
+
+.game-container {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 80px);
+    gap: 18px;
+    margin-bottom: 38px;
+    justify-content: center;
+
+}
+
+.box {
+    width: 80px;
+    height: 80px;
+    background: #fff;
+    border-radius: 10px;
+    border: 2px solid #1d8be3;
+    font-size: 2.2em;
+    color: #1d8be3;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, border 0.2s;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+}
+
+.box:hover {
+    background: #ddeaf6;
+    border-color: #1565a7;
+}
+
+.reset-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+#reset {
+    background: #1d8be3;
+    color: #fff;
+    border: none;
+    font-size: 1.3em;
+    padding: 18px 50px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+}
+
+#reset:hover {
+    background: #1565a7;
+}
+
+
+
+
+
+    
